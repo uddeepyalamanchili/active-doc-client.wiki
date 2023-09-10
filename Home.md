@@ -66,6 +66,7 @@ Install the dependencies (node modules) for the app: `npm install --legacy-peer-
 
 Run the app:  
 - for Mac and Linux:   `npm run start-Mac`
+	- If encountering the error: `ERR_OSSL_EVP_UNSUPPORTED`, it is recommended to execute the command `npm run start-Linux`
 - for Windows:  `npm run start-Windows`
 
 ## Notes
@@ -82,3 +83,9 @@ Run the app:
 | The tool doesn't show rules and tags | Check the open project in the IDE - Restart the IDE and refresh the web app |
 | The rules are shown, but no match or violation is detected | Check whether srcML created the ASTs - Check the srcML version|
 | The fpMax doesn't show results | Check if srcMl works properly - Check if `spmf.jar` library exists in the root directory of the project |
+
+
+#### For Linux Systems:
+| Error | Possible solution | Reason |
+|--|--|--|
+|If you encounter the following error during the installation of srcml: `srcml: error while loading shared libraries: libcrypto.so.1.1: cannot open shared object file: No such file or directory`| `wget http://nz2.archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2.19_amd64.deb` <br /> `sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2.19_amd64.deb` <br /> Note: Please use the updated .deb file link if the above mentioned link has expired. | Latest Linux systems use a different OpenSSL Version. |
