@@ -32,6 +32,12 @@ In the `bin` folder there is a `srcml.exe`, it is likely that you have not:
 
 Uninstall all places where srcML has been installed. Make sure you have the right srcML version. Follow the installation wizard and be sure to select the correct path for installation: "C:\Program Files\srcML 0.9.5\".
 
+### Linux
+
+To verify the installation of the correct version of srcml:
+1. Use `apt list --installed | grep srcml` to check the version.
+2. `srcml <supported_file_name>`: to confirm whether srcml is installed and working correctly or not
+
 
 
 ## Preparing the Environment for using the tool
